@@ -1,79 +1,99 @@
-# Hi, I'm Mritunjay Rajak 👋
+# 👋 Hey, I'm Mritunjay Rajak!
 
-### Java Full Stack Developer | Frontend Developer
+<h3 align="center">💻 Java Full Stack Developer | Frontend Developer | Problem Solver</h3>
 
-I'm a Computer Science undergraduate passionate about building responsive web applications and practical software solutions.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Frontend+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies" alt="Typing SVG">
+</p>
 
-- 📍 Rewa, Madhya Pradesh, India
-- 💻 Currently working on **AI-Powered Hire Sense**
-- 🌱 Learning and exploring Java Full Stack Development
-- 🤝 Interested in problem-solving and collaborative development
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mritu2006&label=Profile%20Views&color=blue&style=flat" alt="Profile views">
+</p>
 
-## 🛠️ Technical Skills
+<hr>
 
-- **Programming Languages:** Java, JavaScript, Python
-- **Java Technologies:** JSE, J2EE, JDBC, Servlets, JSP
-- **Frontend:** HTML5, CSS3, JavaScript, Responsive Web Design
-- **Databases:** SQL, MySQL, RDBMS
-- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Eclipse
-- **Concepts:** DSA, OOP, DBMS, SDLC, API Integration
+<h2>🚀 About Me</h2>
 
-## 💼 Experience
+<ul>
+  <li>🎓 B.Tech Computer Science student (2022–2026)</li>
+  <li>💻 Passionate about Java Full Stack Development</li>
+  <li>🌱 Building responsive and user-friendly web applications</li>
+  <li>🤖 Currently developing <b>AI-Powered Hire Sense</b></li>
+  <li>🧠 Interested in Data Structures, Algorithms and Problem Solving</li>
+  <li>🤝 Believe in continuous learning and teamwork</li>
+  <li>📍 Rewa, Madhya Pradesh, India</li>
+</ul>
 
-**Frontend Developer Intern — Ingversions Digital Pvt. Ltd.**
+<hr>
 
-*March 2025 – September 2025 | Remote*
+<h2>🛠️ Tech Stack</h2>
 
-- Developed responsive and cross-browser user interfaces.
-- Integrated APIs and debugged frontend issues.
-- Collaborated on QA, code reviews, and sprint planning.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,python,mysql,git,github,vscode,idea,eclipse" alt="Tech stack">
+</p>
 
-## 🚀 Projects
+<p>
+  <b>Core Skills:</b> JSE, J2EE, JDBC, Servlets, JSP, OOP, DSA, DBMS, SQL, API Integration.
+</p>
 
-### 1. AI-Powered Hire Sense
+<hr>
 
-**Tech Stack:** HTML5, CSS3, JavaScript, Java, JDBC, Servlets, JSP, MySQL, JSON, Affinda AI
+<h2>💼 Experience</h2>
 
-- Developing an AI-powered job portal.
-- Using Affinda AI for resume parsing and candidate data extraction.
-- Working on matching applicants with relevant job listings.
-- Building a responsive user interface and Java backend.
+<h3>Frontend Developer Intern — Ingversions Digital Pvt. Ltd.</h3>
 
-[View Project](https://github.com/Mritu2006/AI-powered-hire-sense)
+<p><i>March 2025 – September 2025 | Remote</i></p>
 
-### 2. Student Identification System and Transport
+<ul>
+  <li>Built responsive and cross-browser user interfaces.</li>
+  <li>Integrated APIs and debugged frontend issues.</li>
+  <li>Collaborated on QA, code reviews and sprint planning.</li>
+</ul>
 
-**Tech Stack:** HTML5, CSS3, JavaScript, Python, OpenCV, MySQL, Tableau
+<hr>
 
-- Team project using face detection for student identification.
-- Worked on student data, live bus tracking, and ID scanning interfaces.
-- Contributed to backend and data visualization integration.
+<h2>🔥 Featured Projects</h2>
 
-## 🎓 Education
+<h3>🤖 AI-Powered Hire Sense</h3>
 
-**B.Tech — Computer Science**
+<p><b>Technologies:</b> Java | JavaScript | MySQL | JDBC | JSP | Servlets | Affinda AI</p>
 
-Bansal Institute of Research and Technology, Bhopal  
-2022–2026 | CGPA: **8.04**
+<ul>
+  <li>Developing an AI-powered job portal.</li>
+  <li>Integrating resume parsing to extract candidate information.</li>
+  <li>Working on candidate and job matching functionality.</li>
+</ul>
 
-## 📜 Certifications
+<p>
+  <a href="https://github.com/Mritu2006/AI-powered-hire-sense">🔗 Explore Project</a>
+</p>
 
-- Programming in Java — NPTEL (62%)
-- Java with DSA — Apna College
+<h3>🚌 Student Identification System and Transport</h3>
 
-## 🏆 Achievements & Leadership
+<p><b>Technologies:</b> Python | OpenCV | MySQL | JavaScript | Tableau</p>
 
-- Best Cadet Award and NCC 'A' Certificate.
-- Head of Technical, College Coding Club.
-- Led technical events and coding initiatives.
+<ul>
+  <li>Face detection-based student identification.</li>
+  <li>Student data and ID scanning interface.</li>
+  <li>Live bus tracking and transport-related features.</li>
+</ul>
 
-## 🔗 Connect With Me
+<hr>
 
-- [GitHub](https://github.com/Mritu2006)
-- [LinkedIn](https://www.linkedin.com/in/mritunjay-rajak/)
-- [LeetCode](https://leetcode.com/u/mritunjayrajak321/)
-- [HackerRank](https://www.hackerrank.com/profile/0173cs221080)
+<h2>📊 GitHub Statistics</h2>
 
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mritu2006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Mritu2006&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+</p>
 
-⭐ Thanks for visiting my profile!
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mritu2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+</p>
+
+<hr>
+
+<h2>🎓 Education & Certifications</h2>
+
+<ul>
+  <li><b>B.Tech Computer Science</b> — Bansal Institute of Research
